@@ -4,10 +4,10 @@ Small, single-purpose tools, mostly built with [Claude Code](https://claude.com/
 
 ## MCP servers
 
-| Server | Tools |
-|---|---|
-| [online-presence](https://github.com/baldwinsung/online-presence) | Domain registration, hosting provider, TLS certificate, IP holder + abuse contacts (`ip_info`) |
-| [mcp-servers](https://github.com/baldwinsung/mcp-servers) | Weather, cloud-app outage status, internet-exchange status |
+| Server | Tools | Screenshot |
+|---|---|---|
+| [online-presence](https://github.com/baldwinsung/online-presence) | Domain registration, hosting provider, TLS certificate, IP holder + abuse contacts (`ip_info`) | <img src="images/online-presence-mcp.png" width="320" alt=""> |
+| [mcp-servers](https://github.com/baldwinsung/mcp-servers) | Weather, cloud-app outage status, internet-exchange status | <img src="images/mcp-servers.png" width="320" alt=""> |
 
 Hosted at `https://mcp.baldwinsung.com`, for example:
 
@@ -41,7 +41,7 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/toner-menubar/main/inst
 
 ## Other
 
-| Repo | What it does |
-|---|---|
-| [chatgpt-cleaner](https://github.com/baldwinsung/chatgpt-cleaner) | Browser console script to bulk-delete chatgpt.com history |
-| [nyc-pied-tax](https://github.com/baldwinsung/nyc-pied-tax) | Search index over NYC's public supplemental market value roll |
+| Repo | What it does | Screenshot |
+|---|---|---|
+| [chatgpt-cleaner](https://github.com/baldwinsung/chatgpt-cleaner) | Browser console script to bulk-delete chatgpt.com history | <img src="images/chatgpt-cleaner.png" width="320" alt=""> |
+| [nyc-pied-tax](https://github.com/baldwinsung/nyc-pied-tax) | Search index over NYC's public supplemental market value roll | <img src="images/nyc-pied-tax.png" width="320" alt=""> |
