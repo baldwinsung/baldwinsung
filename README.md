@@ -31,11 +31,13 @@ claude mcp add --transport http onlinepresence https://mcp.baldwinsung.com/onlin
 | [toner-menubar](https://github.com/baldwinsung/toner-menubar) | Discovers network printers; toner, trays and page counts via SNMP |
 | [windowlayout-menubar](https://github.com/baldwinsung/windowlayout-menubar) | Saves where every window is, on every Desktop, and puts them back when you log in |
 
-Install proxy + toner: `curl -fsSL https://raw.githubusercontent.com/baldwinsung/homebrew-tap/main/install-menubar-apps.sh | bash`
+Install:
 
-Install windowlayout: `curl -fsSL https://raw.githubusercontent.com/baldwinsung/windowlayout-menubar/main/install.sh | bash`
-
-Install and uninstall scripts live in [homebrew-tap](https://github.com/baldwinsung/homebrew-tap).
+```bash
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/proxy-menubar/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/windowlayout-menubar/main/install.sh | bash
+git clone https://github.com/baldwinsung/toner-menubar.git && cd toner-menubar && ./build.sh   # builds from source
+```
 
 ## Other
 
