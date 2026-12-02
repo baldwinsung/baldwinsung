@@ -36,7 +36,7 @@ Install:
 ```bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/proxy-menubar/main/install.sh | bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/windowlayout-menubar/main/install.sh | bash
-git clone https://github.com/baldwinsung/toner-menubar.git && cd toner-menubar && ./build.sh   # builds from source
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/toner-menubar/main/install.sh | bash
 ```
 
 ## Other
