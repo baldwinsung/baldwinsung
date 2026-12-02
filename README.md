@@ -29,8 +29,11 @@ claude mcp add --transport http onlinepresence https://mcp.baldwinsung.com/onlin
 |---|---|
 | [proxy-menubar](https://github.com/baldwinsung/proxy-menubar) | Current proxy and egress IP, plus diagnostics: PAC fetch and evaluation, proxy reachability, egress check |
 | [toner-menubar](https://github.com/baldwinsung/toner-menubar) | Discovers network printers; toner, trays and page counts via SNMP |
+| [windowlayout-menubar](https://github.com/baldwinsung/windowlayout-menubar) | Saves where every window is, on every Desktop, and puts them back when you log in |
 
-Install both: `curl -fsSL https://raw.githubusercontent.com/baldwinsung/homebrew-tap/main/install-menubar-apps.sh | bash`
+Install proxy + toner: `curl -fsSL https://raw.githubusercontent.com/baldwinsung/homebrew-tap/main/install-menubar-apps.sh | bash`
+
+Install windowlayout: `curl -fsSL https://raw.githubusercontent.com/baldwinsung/windowlayout-menubar/main/install.sh | bash`
 
 Install and uninstall scripts live in [homebrew-tap](https://github.com/baldwinsung/homebrew-tap).
 
