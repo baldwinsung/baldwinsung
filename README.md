@@ -28,8 +28,8 @@ claude mcp add --transport http onlinepresence https://mcp.baldwinsung.com/onlin
 | App | What it does | Screenshot |
 |---|---|---|
 | [proxy-menubar](https://github.com/baldwinsung/proxy-menubar) | Current proxy and egress IP, plus diagnostics: PAC fetch and evaluation, proxy reachability, egress check | <img src="images/proxy-menubar.png" width="320" alt=""> |
-| [toner-menubar](https://github.com/baldwinsung/toner-menubar) | Discovers network printers; toner, trays and page counts via SNMP | |
-| [windowlayout-menubar](https://github.com/baldwinsung/windowlayout-menubar) | Saves where every window is, on every Desktop, and puts them back when you log in | |
+| [toner-menubar](https://github.com/baldwinsung/toner-menubar) | Discovers network printers; toner, trays and page counts via SNMP | <img src="images/toner-menubar.png" width="320" alt=""> |
+| [windowlayout-menubar](https://github.com/baldwinsung/windowlayout-menubar) | Saves where every window is, on every Desktop, and puts them back when you log in | <img src="images/windowlayout-menubar.png" width="320" alt=""> |
 
 Install:
 
