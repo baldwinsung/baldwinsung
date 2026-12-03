@@ -43,5 +43,5 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/toner-menubar/main/inst
 
 | Repo | What it does | Screenshot |
 |---|---|---|
-| [chatgpt-cleaner](https://github.com/baldwinsung/chatgpt-cleaner) | Browser console script to bulk-delete chatgpt.com history | <img src="images/chatgpt-cleaner.png" width="320" alt=""> |
+| [chatgpt-cleaner](https://github.com/baldwinsung/chatgpt-cleaner) | One-click bookmarklet to filter, pick and bulk-delete chatgpt.com chats | <img src="images/chatgpt-cleaner.png" width="320" alt=""> |
 | [nyc-pied-tax](https://github.com/baldwinsung/nyc-pied-tax) | Search index over NYC's public supplemental market value roll | <img src="images/nyc-pied-tax.png" width="320" alt=""> |
