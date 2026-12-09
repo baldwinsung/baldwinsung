@@ -39,6 +39,18 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/windowlayout-menubar/ma
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/toner-menubar/main/install.sh | bash
 ```
 
+## Infrastructure
+
+| Repo | What it does |
+|---|---|
+| [esxi67-ne1000-nicwatch](https://github.com/baldwinsung/esxi67-ne1000-nicwatch) | Self-healing watchdog for ESXi 6.7 hosts whose Intel I219-LM (`ne1000`) gets stuck with "hardware TX hang detected" after a cable move: resets the NIC, then shuts the VMs down cleanly and reboots the host |
+
+Install (on the ESXi host, as root):
+
+```sh
+wget -qO- https://raw.githubusercontent.com/baldwinsung/esxi67-ne1000-nicwatch/main/install.sh | sh
+```
+
 ## Other
 
 | Repo | What it does | Screenshot |
