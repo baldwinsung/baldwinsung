@@ -21,7 +21,14 @@ claude mcp add --transport http onlinepresence https://mcp.baldwinsung.com/onlin
 |---|---|---|
 | [cisco-tui](https://github.com/baldwinsung/cisco-tui) | Terminal UI to apply/remove interface ACLs and save config on Cisco IOS | <img src="images/cisco-tui.png" width="320" alt=""> |
 | [claude-statusline](https://github.com/baldwinsung/claude-statusline) | Two-line Claude Code status line: git repo and branch, context window, 5-hour and weekly usage with reset countdowns and pace | <img src="images/claude-statusline.png" width="320" alt=""> |
+| [mac-info](https://github.com/baldwinsung/mac-info) | About This Mac in the terminal: model, chip, memory, storage, macOS, every display, AppleCare status for the Mac and AirPods, and serial numbers last so the rest copies clean | <img src="images/mac-info.png" width="320" alt=""> |
 | [online-presence](https://github.com/baldwinsung/online-presence) | `onlinepresence example.com`: registration, hosting and TLS certificate for a domain; `onlinepresence 8.8.8.8`: IP holder and abuse contacts | <img src="images/online-presence.png" width="320" alt=""> |
+
+Run mac-info on any Mac:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/mac-info/main/mac-info.sh | bash
+```
 
 ## macOS menu bar apps
 
