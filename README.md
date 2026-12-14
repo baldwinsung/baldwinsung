@@ -1,8 +1,18 @@
-# Baldwin Sung
+<p align="center">
+  <img src="images/banner.png" alt="Baldwin Sung: small, single-purpose tools, mostly built with Claude Code" width="100%">
+</p>
+
+<p align="center">
+  <a href="#-macos-menu-bar-apps">🍎 Menu bar apps</a> ·
+  <a href="#-terminal-tools">⌨️ Terminal tools</a> ·
+  <a href="#-mcp-servers">🔌 MCP servers</a> ·
+  <a href="#%EF%B8%8F-infrastructure">🛠️ Infrastructure</a> ·
+  <a href="#-other">🧰 Other</a>
+</p>
 
 Small, single-purpose tools, mostly built with [Claude Code](https://claude.com/claude-code).
 
-## MCP servers
+## 🔌 MCP servers
 
 | Server | Tools | Screenshot |
 |---|---|---|
@@ -15,7 +25,7 @@ Hosted at `https://mcp.baldwinsung.com`, for example:
 claude mcp add --transport http onlinepresence https://mcp.baldwinsung.com/onlinepresence
 ```
 
-## Terminal tools
+## ⌨️ Terminal tools
 
 | Tool | What it does | Screenshot |
 |---|---|---|
@@ -30,7 +40,7 @@ Run mac-info on any Mac:
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/mac-info/main/mac-info.sh | bash
 ```
 
-## macOS menu bar apps
+## 🍎 macOS menu bar apps
 
 | App | What it does | Screenshot |
 |---|---|---|
@@ -50,7 +60,7 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/storage-menubar/main/in
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/toner-menubar/main/install.sh | bash
 ```
 
-## Infrastructure
+## 🛠️ Infrastructure
 
 | Repo | What it does |
 |---|---|
@@ -62,7 +72,7 @@ Install (on the ESXi host, as root):
 wget -qO- https://raw.githubusercontent.com/baldwinsung/esxi67-ne1000-nicwatch/main/install.sh | sh
 ```
 
-## Other
+## 🧰 Other
 
 | Repo | What it does | Screenshot |
 |---|---|---|
