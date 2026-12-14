@@ -36,6 +36,7 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/mac-info/main/mac-info.
 |---|---|---|
 | [macsec-menubar](https://github.com/baldwinsung/macsec-menubar) | Is my Mac safe on this network? Router or hotspot, public IP, what's listening, who's connected, firewall, plus a read-only security check | <img src="images/macsec-menubar.png" width="320" alt=""> |
 | [proxy-menubar](https://github.com/baldwinsung/proxy-menubar) | Current proxy and egress IP, plus diagnostics: PAC fetch and evaluation, proxy reachability, egress check | <img src="images/proxy-menubar.png" width="320" alt=""> |
+| [storage-menubar](https://github.com/baldwinsung/storage-menubar) | How full is the disk? Green, yellow, red, then a flashing siren from 95% | <img src="images/storage-menubar.png" width="320" alt=""> |
 | [toner-menubar](https://github.com/baldwinsung/toner-menubar) | Discovers network printers; toner, trays and page counts via SNMP | <img src="images/toner-menubar.png" width="320" alt=""> |
 | [windowlayout-menubar](https://github.com/baldwinsung/windowlayout-menubar) | Saves where every window is, on every Desktop, and puts them back when you log in | <img src="images/windowlayout-menubar.png" width="320" alt=""> |
 
@@ -45,6 +46,7 @@ Install:
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/macsec-menubar/main/install.sh | bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/proxy-menubar/main/install.sh | bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/windowlayout-menubar/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/storage-menubar/main/install.sh | bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/toner-menubar/main/install.sh | bash
 ```
 
