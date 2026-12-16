@@ -36,18 +36,20 @@ claude mcp add --transport http onlinepresence https://mcp.baldwinsung.com/onlin
 
 ## 🧹 Mac scripts
 
-One read-only bash file each, nothing to install.
+One file each, no Homebrew. mac-info and mac-wut only read.
 
 | Script | What it does | Screenshot |
 |---|---|---|
 | [mac-info](https://github.com/baldwinsung/mac-info) | About This Mac in the terminal: model, chip, memory, storage, macOS, every display, AppleCare status for the Mac and AirPods, network ports with IP and MAC addresses, and serial numbers last so the rest copies clean | <img src="images/mac-info.png" width="320" alt=""> |
 | [mac-wut](https://github.com/baldwinsung/mac-wut) | Wut is using your Mac? Biggest folders, apps, startup items, memory, and suggestions for what to remove, in the terminal and as a light/dark web page | <img src="images/mac-wut.png" width="320" alt=""> |
+| [mac-ollama-setup](https://github.com/baldwinsung/mac-ollama-setup) | Local AI on your Mac as a service: pinned and verified Ollama that starts at boot, with models that fit your memory | <img src="images/mac-ollama-setup.png" width="320" alt=""> |
 
 Run on any Mac:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/mac-info/main/mac-info.sh | bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/mac-wut/main/mac-wut.sh | bash
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/mac-ollama-setup/main/mac-ollama-setup.sh | sh
 ```
 
 ## 🍎 macOS menu bar apps
