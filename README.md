@@ -57,6 +57,7 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/mac-ollama-setup/main/m
 
 | App | What it does | Screenshot |
 |---|---|---|
+| [claudeproxymenubar](https://github.com/baldwinsung/claudeproxymenubar) | Kill switch for Claude Code: block or allow it at your squid proxies with one click | <img src="images/claudeproxymenubar.png" width="320" alt=""> |
 | [macsec-menubar](https://github.com/baldwinsung/macsec-menubar) | Is my Mac safe on this network? Router or hotspot, public IP, what's listening, who's connected, firewall, plus a read-only security check | <img src="images/macsec-menubar.png" width="320" alt=""> |
 | [proxy-menubar](https://github.com/baldwinsung/proxy-menubar) | Current proxy and egress IP, plus diagnostics: PAC fetch and evaluation, proxy reachability, egress check | <img src="images/proxy-menubar.png" width="320" alt=""> |
 | [storage-menubar](https://github.com/baldwinsung/storage-menubar) | How full is the disk? Green, yellow, red, then a flashing siren from 95% | <img src="images/storage-menubar.png" width="320" alt=""> |
@@ -71,6 +72,7 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/proxy-menubar/main/inst
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/windowlayout-menubar/main/install.sh | bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/storage-menubar/main/install.sh | bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/toner-menubar/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/claudeproxymenubar/main/install.sh | sh -s -- <node1> <node2>
 ```
 
 ## 🛠️ Infrastructure
