@@ -20,7 +20,6 @@ Small, single-purpose tools, mostly built with [Claude Code](https://claude.com/
 | [online-presence](https://github.com/baldwinsung/online-presence) | Domain registration, hosting provider, TLS certificate, IP holder + abuse contacts (`ip_info`) | <img src="images/online-presence-mcp.png" width="320" alt=""> |
 | [mcp-servers](https://github.com/baldwinsung/mcp-servers) | Weather, cloud-app outage status, internet-exchange status | <img src="images/mcp-servers.png" width="320" alt=""> |
 
-Hosted at `https://mcp.baldwinsung.com`, for example:
 
 ```bash
 claude mcp add --transport http onlinepresence https://mcp.baldwinsung.com/onlinepresence
