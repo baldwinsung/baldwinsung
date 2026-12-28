@@ -58,19 +58,32 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/mac-ollama-setup/main/m
 | [toner-menubar](https://github.com/baldwinsung/toner-menubar) | Discovers network printers; toner, trays and page counts via SNMP | <img src="images/toner-menubar.png" width="320" alt=""> |
 | [windowlayout-menubar](https://github.com/baldwinsung/windowlayout-menubar) | Saves where every window is, on every Desktop, and puts them back when you log in | <img src="images/windowlayout-menubar.png" width="320" alt=""> |
 
-Install:
+Install or upgrade all of them except claudeproxymenubar. They open at login:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/baldwinsung/security-menubar/main/install.sh | bash
-curl -fsSL https://raw.githubusercontent.com/baldwinsung/proxy-menubar/main/install.sh | bash
-curl -fsSL https://raw.githubusercontent.com/baldwinsung/windowlayout-menubar/main/install.sh | bash
-curl -fsSL https://raw.githubusercontent.com/baldwinsung/storage-menubar/main/install.sh | bash
-curl -fsSL https://raw.githubusercontent.com/baldwinsung/toner-menubar/main/install.sh | bash
-curl -fsSL https://raw.githubusercontent.com/baldwinsung/claudeproxymenubar/main/install.sh | sh -s -- <node1> <node2>
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/baldwinsung/main/install-menubar-apps.sh | bash
 ```
 
-The first five also open at login. To remove one, use `uninstall.sh` in place
-of `install.sh`; add `-s -- --purge` after `bash` to remove its settings too.
+Remove them, keeping their settings:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/baldwinsung/main/uninstall-menubar-apps.sh | bash
+```
+
+Add options after `bash -s --`, for example `| bash -s -- proxy storage`:
+
+| Option | What it does |
+|---|---|
+| `proxy` `windowlayout` `toner` `security` `storage` | only these apps |
+| `--no-login` | install: don't touch Open at Login |
+| `--dry-run` | uninstall: show what would be removed, change nothing |
+| `--purge` | uninstall: also remove settings, saved window layouts, caches and permissions |
+
+Each app's repo also has its own `install.sh` and `uninstall.sh`. claudeproxymenubar needs your proxy servers:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/claudeproxymenubar/main/install.sh | sh -s -- <node1> <node2>
+```
 
 ## 🛠️ Infrastructure
 
