@@ -51,14 +51,13 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/mac-ollama-setup/main/m
 
 | App | What it does | Screenshot |
 |---|---|---|
-| [claudeproxymenubar](https://github.com/baldwinsung/claudeproxymenubar) | Kill switch for Claude Code: block or allow it at your squid proxies with one click | <img src="images/claudeproxymenubar.png" width="320" alt=""> |
 | [security-menubar](https://github.com/baldwinsung/security-menubar) | Is my Mac safe on this network? Router or hotspot, public IP, what's listening, who's connected, firewall, plus a read-only security check | <img src="images/security-menubar.png" width="320" alt=""> |
 | [proxy-menubar](https://github.com/baldwinsung/proxy-menubar) | Current proxy and egress IP, plus diagnostics: PAC fetch and evaluation, proxy reachability, egress check | <img src="images/proxy-menubar.png" width="320" alt=""> |
 | [storage-menubar](https://github.com/baldwinsung/storage-menubar) | How full is the disk? Green, yellow, red, then a flashing siren from 95% | <img src="images/storage-menubar.png" width="320" alt=""> |
 | [toner-menubar](https://github.com/baldwinsung/toner-menubar) | Discovers network printers; toner, trays and page counts via SNMP | <img src="images/toner-menubar.png" width="320" alt=""> |
 | [windowlayout-menubar](https://github.com/baldwinsung/windowlayout-menubar) | Saves where every window is, on every Desktop, and puts them back when you log in | <img src="images/windowlayout-menubar.png" width="320" alt=""> |
 
-Install or upgrade all of them except claudeproxymenubar. They open at login:
+Install or upgrade all of them. They open at login:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/baldwinsung/baldwinsung/main/install-menubar-apps.sh | bash
@@ -79,11 +78,7 @@ Add options after `bash -s --`, for example `| bash -s -- proxy storage`:
 | `--dry-run` | uninstall: show what would be removed, change nothing |
 | `--purge` | uninstall: also remove settings, saved window layouts, caches and permissions |
 
-Each app's repo also has its own `install.sh` and `uninstall.sh`. claudeproxymenubar needs your proxy servers:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/baldwinsung/claudeproxymenubar/main/install.sh | sh -s -- <node1> <node2>
-```
+Each app's repo also has its own `install.sh` and `uninstall.sh`.
 
 ## 🛠️ Infrastructure
 
